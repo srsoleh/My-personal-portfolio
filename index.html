@@ -3,37 +3,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sartaj Soleh| Portfolio</title>
+  <title>Sartaj Soleh | Professional Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts for Modern Typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
+  <!-- Header & Navigation -->
   <header class="navbar">
-    <a href="#" class="logo"><img src="logo.png" alt="SR logo"></a>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Work</a>
-      <a href="#">About</a>
-      <a href="#">Contact</a>
-    </nav>
+    <div class="nav-container">
+      <a href="#home" class="logo"><img src="logo.png" alt="Sartaj Soleh"></a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-text">
-      <p class="hello">Hello, I'm </p>
-      <h1>SARTAJ SOLEH</h1>
-      <h2>Web Designer and Developer</h2>
-      <p>
-        I am a web designer and developer. 
-        I like to make websites that are simple, colorful and easy to use. 
-        I am always learning new things, and I love to turn ideas into real websites.
-      </p>
-      <a href="#" class="btn btn-p">Hire Me</a>
-      <a href="#" class="btn btn-y">My Work</a>
-    </div>
+  <main>
 
-    <img src="me.jpg" alt="My photo" class="photo">
-  </section>
+    <!-- 1. Home / Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="badge">INTRODUCTION</span>
+        <h1>SARTAJ SOLEH</h1>
+        <h2>Web Designer & Developer</h2>
+        <p class="intro">
+          I build professional, clean, and high-performing websites focused on exceptional user experience and modern design standards. Always turning complex ideas into seamless digital solutions.
+        </p>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="me.jpg" alt="Sartaj Soleh" class="photo">
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section id="about" class="page-section">
+      <div class="page-title">
+        <h2>About Me</h2>
+        <p>Get to know my professional background and engineering journey.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Who I Am</h3>
+          <p>
+            A dedicated web designer and software development student blending creative visual layouts with robust code architecture to build clean web applications.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Education</h3>
+          <p>
+            Pursuing formal studies in computer science and software engineering, specializing in core programming paradigms, interface design, and systems architecture.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>My Philosophy</h3>
+          <p>
+            Simplicity is ultimate sophistication. I prioritize clean component structures, high accessibility, and lightning-fast user interfaces.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="page-section">
+      <div class="page-title">
+        <h2>Technical Skills</h2>
+        <p>Core stack and design methodologies I utilize daily.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Frontend Architecture</h3>
+          <p><strong>HTML:</strong> Accessible structural designs.</p>
+          <p><strong>CSS</strong> Modern layouts, variables, and animations.</p>
+        </div>
+
+        <div class="card">
+          <h3>Development Tools</h3>
+          <p><strong>Version Control:</strong> Git & GitHub workflows.</p>
+          <p><strong>Environments:</strong> VS Code, Python scripting, and debugging.</p>
+        </div>
+
+       
+      </div>
+    </section>
+
+    <!-- 4. Portfolio / My Work Section -->
+    <section id="work" class="page-section">
+      <div class="page-title">
+        <h2>Featured Projects</h2>
+        <p>Selected works showcasing code structure and visual styling.</p>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Personal Portfolio</h3>
+          <p>A high-performance modern portfolio template built entirely with pure, dependency-free CSS3 and HTML5.</p>
+          <a href="#home" class="project-link">Explore Case &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Smart Senior Assistant</h3>
+          <p>A web-based assistive interface featuring user profile dashboards, alert systems, and care monitoring telemetry.</p>
+          <a href="#contact" class="project-link">Request Access &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Community Directory</h3>
+          <p>An organized data management interface indexing regional professional contacts and local enterprise categories.</p>
+          <a href="#contact" class="project-link">Request Access &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Contact Section -->
+    <section id="contact" class="page-section">
+      <div class="page-title">
+        <h2>Get In Touch</h2>
+        <p>Have an inquiry or collaboration proposal? Send a message below.</p>
+      </div>
+
+      <form class="contact-form" action="#">
+        <div>
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Abc Xyz" required>
+        </div>
+
+        <div>
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="abc11@example.com" required>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-about">
+        <h3>Sartaj Soleh</h3>
+        <p>Web Designer & Developer. Creating impactful digital experiences.</p>
+      </div>
+
+      
+
+    <p class="footer-bottom">&copy; 2026 Sartaj Soleh. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
